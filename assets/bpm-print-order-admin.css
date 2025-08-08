@@ -1,0 +1,5 @@
+#bpm_stages_repeater, #bpm_other_costs_repeater { margin-bottom: 12px; }
+.bpm-stage-row, .bpm-other-cost-row { display: flex; gap: 8px; align-items: center; margin-bottom: 6px; }
+#bpm_stages_repeater button, #bpm_other_costs_repeater button { margin-left: 4px; }
+#bpm_stages_repeater > button, #bpm_other_costs_repeater > button { margin-top: 6px; }
+.bpm-stage-row input, .bpm-other-cost-row input, .bpm-stage-row select { height: 28px; }
